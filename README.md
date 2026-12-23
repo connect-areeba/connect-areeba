@@ -1,7 +1,4 @@
 ![Areeba, CS Student, AI Explorer, Problem Solver](./areeba-banner-matte.png)
-
-## Hi there 👋
-
 <!--
 **connect-areeba/connect-areeba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
